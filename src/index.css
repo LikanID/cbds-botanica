@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-emerald-premium: #1e4d3b;
+  --color-emerald-premium-light: #2a5a47;
+  --color-emerald-premium-dark: #123327;
+  --color-gold-warm: #c5a059;
+  --color-gold-warm-muted: #b08d4b;
+  --color-gold-warm-light: #d6b472;
+  --color-beige-light: #f9f7f2;
+  --color-beige-dark: #eeebe2;
+  
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-mono: "Fira Mono", monospace;
+}
+
+/* Custom fade-in and premium animations utility */
+@layer utilities {
+  .text-glow {
+    text-shadow: 0 0 20px rgba(197, 161, 80, 0.2);
+  }
+}
